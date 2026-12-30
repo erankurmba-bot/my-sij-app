@@ -1,0 +1,20 @@
+<svg width="520" height="132" viewBox="0 0 520 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sij-bg" x1="20" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6F8FFF"/>
+      <stop offset="0.48" stop-color="#3158ED"/>
+      <stop offset="1" stop-color="#1834A6"/>
+    </linearGradient>
+    <linearGradient id="sij-cut" x1="37" y1="22" x2="99" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F2FF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="116" height="116" rx="30" fill="url(#sij-bg)"/>
+  <path d="M91 35H64C49 35 38 45 38 58C38 69 45 76 58 80L76 86C84 89 88 93 88 99C88 106 82 111 71 111H40" stroke="url(#sij-cut)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M41 97L65 97M65 97C77 97 86 90 86 80C86 72 81 67 70 63L50 57C43 55 39 49 39 43C39 34 48 27 61 27H92" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="102" cy="26" r="7" fill="#7CFAE2"/>
+  <text x="150" y="91" fill="#17283B" font-family="Manrope, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="8">SIJ</text>
+  <path d="M342 91H486" stroke="#3158ED" stroke-width="3"/>
+  <circle cx="493" cy="91" r="6" fill="#3158ED"/>
+</svg>

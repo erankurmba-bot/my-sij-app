@@ -1,0 +1,6 @@
+@Sij.Api_HostAddress = http://sijbackend.doasp.net
+
+GET {{Sij.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

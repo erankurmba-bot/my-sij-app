@@ -1,0 +1,24 @@
+:root { --pointer-x: 0; --pointer-y: 0; --pointer-left: 50vw; --pointer-top: 50vh; }
+.app { perspective: none; overflow: visible; }
+.app::before { content:''; position:fixed; z-index:5; left:var(--pointer-left); top:var(--pointer-top); width:180px; height:180px; transform:translate(-50%,-50%); border-radius:50%; pointer-events:none; background:radial-gradient(circle,rgba(83,205,255,.09),rgba(49,88,237,.025) 35%,transparent 68%); mix-blend-mode:screen; }
+.hero-grid { transform-style:preserve-3d; }
+.hero-copy { transform:translateZ(28px); }
+.ai-visual { transform:rotateY(calc(var(--pointer-x) * -4deg)) rotateX(calc(var(--pointer-y) * 4deg)); transform-style:preserve-3d; transition:transform .18s ease-out; }
+.ai-grid { transform:translateZ(-35px) scale(1.08); }
+.robot-head { transform:translateX(-50%) translateZ(55px); filter:drop-shadow(calc(var(--pointer-x) * -18px) calc(var(--pointer-y) * -18px + 28px) 28px rgba(0,0,0,.38)); }
+.robot-ear-left { transform:translateZ(-10px); }
+.robot-ear-right { transform:translateZ(-10px); }
+.data-pill-top { transform:translateZ(85px) translate(calc(var(--pointer-x) * 7px),calc(var(--pointer-y) * 7px)); }
+.data-pill-bottom { transform:translateZ(70px) translate(calc(var(--pointer-x) * -8px),calc(var(--pointer-y) * -5px)); }
+.neural-node { transform:translateZ(95px); }
+.service-card, .project-card, .team-card { transform-style:preserve-3d; transition:transform .25s ease, box-shadow .25s ease, background .25s ease; }
+.service-card:hover, .project-card:hover { transform:translateY(-8px) rotateX(2deg) rotateY(-2deg); box-shadow:0 22px 55px rgba(30,55,90,.16); }
+.team-card:hover { transform:translateY(-10px) rotateX(3deg) scale(1.015); box-shadow:0 24px 55px rgba(19,40,65,.18); }
+.team-photo img { transform:scale(1.04) translate(calc(var(--pointer-x) * -2px),calc(var(--pointer-y) * -2px)); }
+.team-card:hover .team-photo img { transform:scale(1.09); }
+.about-art { transform-style:preserve-3d; box-shadow:24px 30px 70px rgba(0,0,0,.22); }
+.about-art .code-window { transform:rotate(-2deg) translateZ(45px); }
+.about-badge { transform:translateZ(70px); }
+.contact-section { position:relative; overflow:hidden; }
+.contact-section::before { content:''; position:absolute; width:420px; height:420px; right:-180px; top:-180px; border-radius:50%; border:1px solid rgba(255,255,255,.18); box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.018); }
+@media (hover:none), (prefers-reduced-motion:reduce) { .app::before,.ai-visual { display:none; } .service-card:hover,.project-card:hover,.team-card:hover{transform:none} }
