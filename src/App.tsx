@@ -95,7 +95,7 @@ function App() {
             </div>
           </div>
           <div className="container stats-row">
-            <div><strong>9+</strong><span>{t.stats[0]}</span></div>
+            <div><strong>10+</strong><span>{t.stats[0]}</span></div>
             <div><strong>600+</strong><span>{t.stats[1]}</span></div>
             <div><strong>120+</strong><span>{t.stats[2]}</span></div>
             <div className="trusted">Trusted by growing teams<span>◆ &nbsp; NORTHSTAR &nbsp;◆ &nbsp; ORBIT &nbsp;◆ &nbsp; vertex</span></div>
@@ -113,7 +113,7 @@ function App() {
 
         <section className="section about-section" id="about">
           <div className="container about-grid">
-            <div className="about-art"><div className="code-window"><div className="window-bar"><i /><i /><i /></div><code><span>01</span> const future = create();<br/><span>02</span> future.build(<b>"with purpose"</b>);</code></div><div className="about-badge"><strong>9+</strong><span>Years building<br/>digital products</span></div></div>
+            <div className="about-art"><div className="code-window"><div className="window-bar"><i /><i /><i /></div><code><span>01</span> const future = create();<br/><span>02</span> future.build(<b>"with purpose"</b>);</code></div><div className="about-badge"><strong>10+</strong><span>Years building<br/>digital products</span></div></div>
             <div className="about-copy"><p className="eyebrow">{t.aboutEyebrow}</p><h2>{t.aboutTitle}</h2><p>{t.aboutText}</p><ul>{t.aboutPoints.map((point) => <li key={point}><span>✓</span>{point}</li>)}</ul><a className="button button-dark" href="#contact">{t.getStarted}<span>↗</span></a></div>
           </div>
         </section>

@@ -7,7 +7,6 @@ type Message = { from: 'bot' | 'user'; text: string; timestamp?: number }
 type HistoryRange = 'history' | 'day' | 'week' | 'all'
 type LeadStage = 'phoneConsent' | 'phone' | 'email' | 'name' | 'requirement' | 'technology' | 'budget' | 'idle'
 
-const quickPrompts = ['Website development', 'Mobile app', 'AI automation', 'Create project request']
 const welcomeMessage = 'Hello! I am SIJ AI. Would you like to share your phone number?'
 
 export function AiAssistant() {
@@ -263,9 +262,7 @@ export function AiAssistant() {
         ? ['React / Next.js', 'React Native / Flutter', 'WordPress', 'Need recommendation']
         : leadStage === 'budget'
           ? ['Under ₹50,000', '₹50,000–₹1 lakh', '₹1 lakh–₹5 lakh', '₹5 lakh+']
-          : leadStage === 'idle'
-            ? quickPrompts
-            : []
+          : []
 
   return (
     <>
